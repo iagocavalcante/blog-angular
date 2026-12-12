@@ -24,7 +24,7 @@
     "jquery": "3.4.1",
     "ng-jhipster": "0.11.5",
     "ng2-webstorage": "2.0.0",
-    "reflect-metadata": "0.1.13",
+    "reflect-metadata": "0.2.2",
     "rxjs": "6.5.5",
     "swagger-ui": "3.25.0",
     "sockjs-client": "1.3.0",
